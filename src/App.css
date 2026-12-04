@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.nav-element {
+  background-color: #e2e8f0;
+  height: 10vh;
+  padding: 20px;
+}
+.website-image {
+  height: 45px;
+  width: 150px;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+.select-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.select {
+  background-color: #f1f5f9;
+  border: 1px solid #e6e9ec;
+  outline: none;
+  border-radius: 4px;
+  padding-left: 8px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  width: 300px;
+}
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+.app-container {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 80%;
+}
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+.failure-image {
+  height: 275px;
+  width: 275px;
+}
+.header {
+  font-family: 'Roboto';
+  font-size: 42px;
+  font-weight: bold;
+  color: #475569;
+  margin-bottom: 7px;
+}
+.paragraph {
+  font-family: 'Roboto';
+  font-size: 20px;
+  color: #475569;
+}
+.button {
+  background-color: #328af2;
+  color: #ffffff;
+  padding: 7px;
+  border: none;
+  outline: none;
+  border-radius: 3px;
+}

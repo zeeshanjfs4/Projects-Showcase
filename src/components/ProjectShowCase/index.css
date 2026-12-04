@@ -1,0 +1,14 @@
+.app-list {
+    width: 20%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.picture {
+    height: 145px;
+    width: 100%;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+}
+.name {
+    font-family: 'Roboto';
+}
